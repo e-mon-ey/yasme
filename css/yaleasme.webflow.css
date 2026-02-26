@@ -138,7 +138,7 @@ h4 {
 }
 
 .body {
-  background-image: url('../images/ooorganize-13.svg');
+  background-image: url('yasme/images/ooorganize-13.svg');
   background-position: 0 0;
   background-size: auto;
 }
@@ -1777,14 +1777,14 @@ h4 {
 }
 
 .board-member-image-wrap.raja {
-  background-image: url('../images/raja.jpeg');
+  background-image: url('yasme/images/raja.jpeg');
   background-position: 50%;
   background-size: cover;
   max-width: none;
 }
 
 .board-member-image-wrap.bronson {
-  background-image: url('../images/bronson-2.jpeg');
+  background-image: url('yasme/images/bronson-2.jpeg');
   background-position: 50%;
   background-size: cover;
   max-width: none;
@@ -1792,43 +1792,43 @@ h4 {
 }
 
 .board-member-image-wrap.ohern {
-  background-image: url('../images/ohern.webp');
+  background-image: url('yasme/images/ohern.webp');
   background-position: 0 0;
   background-size: cover;
 }
 
 .board-member-image-wrap.bennett {
-  background-image: url('../images/bennett.webp');
+  background-image: url('yasme/images/bennett.webp');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.lily {
-  background-image: url('../images/lily.jpeg');
+  background-image: url('yasme/images/lily.jpeg');
   background-position: 0 0;
   background-size: cover;
 }
 
 .board-member-image-wrap.max {
-  background-image: url('../images/max.jpeg');
+  background-image: url('yasme/images/max.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.brian {
-  background-image: url('../images/brian.jpeg');
+  background-image: url('yasme/images/brian.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.eric {
-  background-image: url('../images/eric.jpeg');
+  background-image: url('yasme/images/eric.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.emilee {
-  background-image: url('../images/Emilee.jpeg');
+  background-image: url('yasme/images/Emilee.jpeg');
   background-position: 50%;
   background-size: cover;
 }
@@ -1838,7 +1838,7 @@ h4 {
 }
 
 .board-member-image.emilee {
-  background-image: url('../images/Emilee.jpeg');
+  background-image: url('yasme/images/Emilee.jpeg');
   background-position: 50%;
   background-size: cover;
 }
