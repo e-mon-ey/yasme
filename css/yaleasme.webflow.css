@@ -996,26 +996,26 @@ h4 {
 }
 
 .hero-image-wrap.about {
-  background-image: url('../images/Workshop-small.jpeg');
+  background-image: url('yasme/images/Workshop-small.jpeg');
   background-position: 0 0;
   background-size: auto;
 }
 
 .hero-image-wrap.mission {
-  background-image: url('../images/student-studying-small.jpeg');
+  background-image: url('yasme/images/student-studying-small.jpeg');
   background-position: 50%;
   background-size: auto;
 }
 
 .hero-image-wrap.join {
   background-color: #fff;
-  background-image: url('../images/join-pic.jpg');
+  background-image: url('yasme/images/join-pic.jpg');
   background-position: 50%;
   background-size: cover;
 }
 
 .hero-image-wrap.board {
-  background-image: url('../images/library-overhead-2.jpeg');
+  background-image: url('yasme/images/library-overhead-2.jpeg');
   background-position: 50%;
   background-size: auto;
   height: 500px;
