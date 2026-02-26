@@ -138,7 +138,7 @@ h4 {
 }
 
 .body {
-  background-image: url('yasme/images/ooorganize-13.svg');
+  background-image: url('../images/ooorganize-13.svg');
   background-position: 0 0;
   background-size: auto;
 }
@@ -990,32 +990,32 @@ h4 {
 }
 
 .hero-image-wrap.home {
-  background-image: url('yasme/images/library-overhead.jpeg');
+  background-image: url('../images/library-overhead.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .hero-image-wrap.about {
-  background-image: url('yasme/images/Workshop-small.jpeg');
+  background-image: url('../images/Workshop-small.jpeg');
   background-position: 0 0;
   background-size: auto;
 }
 
 .hero-image-wrap.mission {
-  background-image: url('yasme/images/student-studying-small.jpeg');
+  background-image: url('../images/student-studying-small.jpeg');
   background-position: 50%;
   background-size: auto;
 }
 
 .hero-image-wrap.join {
   background-color: #fff;
-  background-image: url('yasme/images/join-pic.jpg');
+  background-image: url('../images/join-pic.jpg');
   background-position: 50%;
   background-size: cover;
 }
 
 .hero-image-wrap.board {
-  background-image: url('yasme/images/library-overhead-2.jpeg');
+  background-image: url('../images/library-overhead-2.jpeg');
   background-position: 50%;
   background-size: auto;
   height: 500px;
@@ -1777,14 +1777,14 @@ h4 {
 }
 
 .board-member-image-wrap.raja {
-  background-image: url('yasme/images/raja.jpeg');
+  background-image: url('../images/raja.jpeg');
   background-position: 50%;
   background-size: cover;
   max-width: none;
 }
 
 .board-member-image-wrap.bronson {
-  background-image: url('yasme/images/bronson-2.jpeg');
+  background-image: url('../images/bronson-2.jpeg');
   background-position: 50%;
   background-size: cover;
   max-width: none;
@@ -1792,43 +1792,43 @@ h4 {
 }
 
 .board-member-image-wrap.ohern {
-  background-image: url('yasme/images/ohern.webp');
+  background-image: url('../images/ohern.webp');
   background-position: 0 0;
   background-size: cover;
 }
 
 .board-member-image-wrap.bennett {
-  background-image: url('yasme/images/bennett.webp');
+  background-image: url('../images/bennett.webp');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.lily {
-  background-image: url('yasme/images/lily.jpeg');
+  background-image: url('../images/lily.jpeg');
   background-position: 0 0;
   background-size: cover;
 }
 
 .board-member-image-wrap.max {
-  background-image: url('yasme/images/max.jpeg');
+  background-image: url('../images/max.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.brian {
-  background-image: url('yasme/images/brian.jpeg');
+  background-image: url('../images/brian.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.eric {
-  background-image: url('yasme/images/eric.jpeg');
+  background-image: url('../images/eric.jpeg');
   background-position: 50%;
   background-size: cover;
 }
 
 .board-member-image-wrap.emilee {
-  background-image: url('yasme/images/Emilee.jpeg');
+  background-image: url('../images/Emilee.jpeg');
   background-position: 50%;
   background-size: cover;
 }
@@ -1838,7 +1838,7 @@ h4 {
 }
 
 .board-member-image.emilee {
-  background-image: url('yasme/images/Emilee.jpeg');
+  background-image: url('../images/Emilee.jpeg');
   background-position: 50%;
   background-size: cover;
 }
